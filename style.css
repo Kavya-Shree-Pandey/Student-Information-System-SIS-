@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+  /* border: 2px solid red; */
+  margin: 0;
+  padding: 0;
+}
+html {
+  height: 100%;
+}
+
+/* LOGIN PAGE */
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+ 
+}
+
+.loginpage {
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 0, 0, 0),
+    rgb(236, 128, 128)
+  );
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+  justify-content: center;
+  width: 70%;
+  min-height: auto;
+  border-radius: 18px;
+  margin: auto;
+}
+
+.left {
+  flex: 1;
+  margin: 2px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left {
+  background-image: url(images/sis_img.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.right {
+  /* From https://css.glass */
+  background: rgba(215, 3, 3, 0.17);
+  border-radius: 18px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.727);
+  backdrop-filter: blur(3.6px);
+  -webkit-backdrop-filter: blur(3.6px);
+  border: 1px solid rgba(213, 99, 99, 0.72);
+
+  flex: 1;
+  margin: 2px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.login {
+  padding-bottom: 20px;
+  font-size: 300%;
+}
+
+.page {
+  padding: 30px;
+  border-radius: 18px;
+}
+
+.display,
+.btn,
+.options{
+  width: 100%;
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.display {
+  width: 20rem;
+  height: 2rem;
+  border-radius: 15px;
+  border-color: transparent;
+  background-color: white;
+  margin: 5px 0;
+}
+
+.btn {
+  margin-top: 20px;
+  width: 20rem;
+  border-radius: 15px;
+  height: 3rem;
+  border-color: transparent;
+  background-color: #393436;
+  color: white;
+  transition: 0.3s;
+  font-size: x-large;
+}
+
+.btn:hover {
+  opacity: 0.8;
+  background-color: rgb(7, 5, 5);
+  transform: scale(1.05);
+}
+
+.options {
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  width: 20rem;
+  padding-left: 2px;
+  padding-right: 2px;
+}
+
+#forget-password {
+  text-decoration: none;
+  color: rgb(231, 44, 34);
+}
+
+.account {
+  margin-top: 10px;
+  color: black;
+}
+
+#Sign-up,
+a {
+  color: rgb(231, 44, 34);
+  font-weight: bolder;
+}
+
+.img {
+  width: 60px;
+  margin: 2px 5px 0 0;
+}
+
+.sis {
+  margin: 10px;
+}
+
+.logo {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@media(max-width:768px){
+
+  body{
+    display: block;
+  }
+
+  .container{
+    display: block;
+    max-width:  100%;
+    margin-top: 50%;
+  }
+
+  .left{
+    display: none;
+  }
+
+  .right{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .page{
+    width: 90%;
+    max-width: 300px;
+    padding: 20px;
+  }
+
+  .display,
+  .btn,
+  .options{
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+  }
+
+  .login{
+    font-size: 2rem;
+  }
+
+  .logo{
+    /* position: static; */
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  .sis{
+
+    align-items: center;
+    justify-content: center;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 1.2rem; */
+  }
+
+  .img{
+    width: 40px;
+  }
+}
+/* "Registration Form" */
+
+.registration {
+  /* margin-left: 250px; */
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 2%,
+    rgba(9, 9, 121, 1) 26%,
+    rgba(0, 212, 255, 1) 73%
+  );
+}
+.display{
+  margin-bottom: 20px;
+}
+.reg {
+  /* left: 64%; */
+  color: rgb(69, 44, 44);
+  text-shadow: 2px 2px 8px #c09090;
+  /* font-size: 100%; */
+}
+
+.style-reg {
+  width: 90%;
+  max-width: 350px;
+  min-height: auto;
+  padding: 15px;
+
+  border-radius: 18px;
+  box-shadow: 0 4px 30px rgba(212, 185, 185, 0.926);
+  backdrop-filter: blur(3.6px);
+  -webkit-backdrop-filter: blur(3.6px);
+  border: 1px solid rgba(115, 100, 100, 0.72);
+
+  background: linear-gradient(
+    0deg,
+    rgba(34, 193, 195, 1) 0%,
+    rgba(253, 187, 45, 1) 100%
+  );
+}
+
+
+#course,#semester{
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+@media (max-width: 300px) {
+  .style-reg {
+    width: 100%;
+    padding: 19px;
+  }
+}
+
+
+

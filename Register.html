@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="registration">
+    <div class="logo reg"><h1 class="sis "><img src="images/sis (2).png" class="img">SIS(Student Information System)</h1></div>
+<div class=" style-reg ">
+<h3 class="login">Register</h3>
+<input type="text" id="name" class="display" placeholder="Full Name">
+<br>
+<input type="text" id="email" class="display" placeholder="Enter your email">
+<br>
+<input type="password"  id="password" class="display" placeholder="Password">
+<br>
+<input type="password" id="confirm-password" class="display" placeholder="Confirm Password">
+<br>
+<input type="text" id="roll-number"  class="display"placeholder="Roll Number">
+<br>
+<select  id="course">
+    <option >Select Course</option>
+    <option >BCA</option>
+    <option >BSc</option>
+    <option >B.Com</option>
+    <option >B.Tech</option>
+</select>
+<br>
+<select  id="semester">
+    <option >Select Semester</option>
+    <option >1</option>
+    <option >2</option>
+    <option >3</option>
+    <option >4</option>
+    <option >5</option>
+    <option >6</option>
+    <option >7</option>
+    <option >8</option>
+</select>
+<br>
+<button class="btn" onclick="register()">Register</button>
+<p>
+    Already have an account?<a href="login.html">Login</a>
+</p>
+
+</div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+    /* border: 2px solid red; */
+}
+body {
+    width: 100%;
+    min-height: 100vh;
+   
+  }
+.div{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+    
+}
+.good{
+    background: #d4edda;
+    color: green;
+}
+
+.average{
+    background: #fff3cd;
+    color: orange;
+}
+
+.poor{
+    background: #f8d7da;
+    color: red;
+}
+
+#search{
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 500px;
+}
+
+button{
+    margin: 10px;
+    padding: 8px 15px;
+    cursor: pointer;
+    background: navy;
+    color: white;
+    border-radius: 12px;
+    border: none;
+}
+
+
+
+table{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+
+th td{
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background: #2c3e50;
+    color: white;
+    padding: 12px;
+}
+
+tr{
+    text-align: center;
+}
+
+tr:hover{
+    background-color: #f5f5f5;
+}
+
+.fa-plus{
+    margin: 2px;
+}
+
+h2{
+   text-align: center;
+   font-size: 400%;
+   background: #2c3e50;
+   color: white;
+}
+
+@media (max-width:768px){
+
+    table{
+        width: 100%;
+        font-size: 12px;
+
+    }
+
+    th,td{
+        padding: 6px;
+    }
+
+    h2{
+        text-align: center;
+        font-size: 18px;
+    }
+
+    #search{
+        width: 90%;
+    }
+
+    button{
+        font: 12px;
+        padding: 5px 10px;
+    }
+
+    .table-container{
+        overflow-x: auto;
+    }
+
+}

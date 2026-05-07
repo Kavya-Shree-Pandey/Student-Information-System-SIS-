@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIS Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>SIS</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <button onclick="goToLogin()">Login</button>
+            <button onclick="goToRegister()">Register</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="text">
+            <h1>Student Information System</h1>
+            <p>A simple way to manage student data efficiently.</p>
+            <button onclick="goToLogin()">Login</button>
+            <button class="outline" onclick="goToRegister()">Register</button>
+        </div>
+
+        <div class="image">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="dashboard">
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <h2>Features</h2>
+        <div class="cards">
+            <div class="card">Student Management</div>
+            <div class="card">Search & Delete</div>
+            <div class="card">User Login System</div>
+            <div class="card">Responsive Design</div>
+        </div>
+    </section>
+
+<script>
+function goToLogin() {
+    window.location.href = "login.html";
+}
+
+function goToRegister() {
+    window.location.href = "Register.html";
+}
+</script>
+
+</body>
+</html>
